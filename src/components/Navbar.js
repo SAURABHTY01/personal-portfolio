@@ -69,7 +69,7 @@ const Navbar = () => {
         </div>
       </div>
       <ul className={`nav-list ${showMenu ? "show" : ""}`}>
-        <li className={`nav-item ${navItem === "home" ? "active" : ""}`}>
+        <li className={`nav-item ${navItem === "home" ? "active" : ""}`} >
           <Link
             href="home"
             className="nav-link"
